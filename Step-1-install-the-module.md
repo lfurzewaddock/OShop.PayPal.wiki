@@ -34,6 +34,6 @@ Navigate to the home page of the GitHub project fork, or the parent GitHub proje
 
 ![Orchard dashboard modules enable OShop.PayPal feature complete](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature-complete.gif)
 
-**(8)** You have successfully installed the OShop PayPal module for OShop in your Orchard CMS instance. It is ready to be configured.
-
 Visit the Orchard documentation: [Enabling and disabling features](http://docs.orchardproject.net/Documentation/Enabling-and-disabling-features) for more information.
+
+**(8)** You have successfully installed the OShop PayPal module for OShop in your Orchard CMS instance. It is ready to be configured.
