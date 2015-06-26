@@ -4,6 +4,6 @@
 
 ### [Step 2 | configure the module](Step-2-configure-the-module)
 
-### [Step 3 | test in the sandbox](Step-2-configure-the-module)
+### [Step 3 | test in the sandbox](Step-3-test-in-the-sandbox)
 
 ### [Step 4 | go live!](Step-4-go-live!)
