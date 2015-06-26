@@ -20,7 +20,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(8)** After a short while you will be presented with the credentials of your new app.
 
-**(9)** Notice the 'Sandbox' / 'Live toggle switch towards the top right corner of the the page. Ensure that 'Sandbox' is selected.
+**(9)** Notice the 'Sandbox' / 'Live' toggle switch towards the top right corner of the the page. Ensure that 'Sandbox' is selected.
 
 **(10)** Towards the bottom of the page under the heading 'SANDBOX APP SETTINGS' ensure that only the 'Accept payments' option is selected. Remember to click the 'Advanced options' link after 'Accept payments' and check that both 'Future Payments' and 'Billing agreements' options are not selected. 
 
@@ -34,7 +34,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **OShop > Settings > PayPal**
 
-**(14)** Enter your Client ID and Secret strings created earlier and check the 'Use sandbox' check box, before clicking the 'Save' button.
+**(14)** Enter your Client ID and Secret strings with the 'SANDBOX API CREDENTIALS' created earlier and make sure the 'Use sandbox' check box is selected, before clicking the 'Save' button.
 
 ![Orchard dashboard OShop.PayPal enter settings](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-settings-complete.gif)
 
