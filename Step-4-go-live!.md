@@ -24,7 +24,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(10)** You will need the 'Client ID' and 'Secret' strings under the heading 'Credential Pairs' to configure your OShop.PayPal module.
 
-### Enter your PayPal live app API credentials
+### Enter your PayPal app live API credentials
 
 **(11)** Navigate to the OShop.PayPal settings
 
