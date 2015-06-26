@@ -28,7 +28,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(11)** Navigate to the OShop.PayPal settings
 
-**OShop > Settings > PayPal**
+**Orchard Admin Dashboard > OShop > Settings > PayPal**
 
 **(12)** Replace your Client ID and Secret strings with the 'LIVE API CREDENTIALS' retrieved earlier and make sure the 'Use sandbox' check box is not selected, before clicking the 'Save' button.
 
