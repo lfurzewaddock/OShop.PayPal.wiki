@@ -8,17 +8,15 @@ Navigate to the  home page of the github project fork, such as this one or the p
 
 ![Screenshot of 'Download ZIP' button.](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Github-OShop-PayPal-project-home-download-ZIP-button.gif)
 
-https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Github-OShop-PayPal-project-home-download-ZIP-button.gif
-
 **(2)** Extract the contents of the ZIP file. 
 
 **(3)** Rename the extracted folder to 'OShop.PayPal'.
 
-https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/OShop-PayPal-folder-structure.gif
+![OShop.PayPal module folder structure.](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/OShop-PayPal-folder-structure.gif)
 
 **(4)** Copy this folder and its contents into the 'Modules' folder in the root directory of your Orchard instance.
 
-https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-root-module-folder.gif
+![Orchard root module folder.](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-root-module-folder.gif)
 
 ### Enable the OShop.PayPal feature
 
@@ -26,11 +24,11 @@ https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-
 
 **(6)** Locate the OShop.PayPal feature and click 'enable'.
 
-https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature.gif
+![Orchard dashboard modules enable OShop.PayPal feature](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature.gif)
 
 **(7)** If everything went well you will see the message "OShop PayPal was enabled" in green appear and if it was not already enabled you will also see "OShop Payment was enabled" as the OShop PayPal depends on it.
 
-https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature-complete.gif
+![Orchard dashboard modules enable OShop.PayPal feature complete](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature-complete.gif)
 
 **(8)** You have successfully installed the OShop PayPal module for OShop in your Orchard CMS instance. 
 
