@@ -3,3 +3,7 @@
 ### [Step 1 | install the module](Step-1-install-the-module)
 
 ### [Step 2 | configure the module](Step-2-configure-the-module)
+
+### [Step 3 | test in the sanbox](Step-2-configure-the-module)
+
+### [Step 4 | go live](Step-2-configure-the-module)
