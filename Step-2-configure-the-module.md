@@ -44,9 +44,11 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 ### Use a 3 letter currency code
 
-Ensure you have entered a supported 3 letter currency code in the 'Iso Code' field, e.g. EUR or GBP
+**(16)** Navigate to the OShop general settings
 
-**OShop > Settings > General - Iso Code**
+**OShop > Settings > General**
+
+Ensure you have entered a supported 3 letter currency code into the 'Iso Code' field, e.g. EUR or GBP
 
 Visit the PayPal developer documentation: [Country & Currency Support for PayPal REST API Payments](https://developer.paypal.com/docs/integration/direct/rest_api_payment_country_currency_support/) for more information.
 
