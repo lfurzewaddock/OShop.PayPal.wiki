@@ -1,4 +1,4 @@
-WIP
+### WIP
 
 
 [https://developer.paypal.com](https://developer.paypal.com)
@@ -25,4 +25,4 @@ Ensure you have entered a supported 3 letter currency code in the 'Iso Code' fie
 
 *OShop > Settings > General - Iso Code*
 
-Visit the PayPal developer documentation: [Country & Currency Support for PayPal REST API Payments](https://developer.paypal.com/docs/integration/direct/rest_api_payment_country_currency_support/)
+Visit the PayPal developer documentation: [Country & Currency Support for PayPal REST API Payments](https://developer.paypal.com/docs/integration/direct/rest_api_payment_country_currency_support/) for more information.
