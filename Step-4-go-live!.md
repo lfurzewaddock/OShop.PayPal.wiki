@@ -1,10 +1,10 @@
-### Get your PayPal app live details
+### Get your PayPal app live credentials
 
 The OShop.PayPal module implements the PayPal REST API for accepting a PayPal payment. PayPal provides a Sandbox environment for testing before 'going live', switching to the live environment when you are satisfied everything is working as expected.
 
 To use this API in both the Sandbox and live environments, you need to get your application credentials, including an OAuth token used in each API call.
 
-**(1)** Visit the PayPal Developer site [https://developer.paypal.com](https://developer.paypal.com) to retrieve the details of your live app.
+**(1)** Visit the PayPal Developer site [https://developer.paypal.com](https://developer.paypal.com) to retrieve the credentials of your live app.
 
 **(2)** Log in with your existing standard PayPal account.
 
@@ -14,7 +14,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(5)** Click the app you wish to go live with.
 
-**(6)** After a short while you will be presented with the details of your app.
+**(6)** After a short while you will be presented with the credentials of your app.
 
 **(7)** Notice the 'Sandbox' / 'Live' toggle switch towards the top right corner of the the page. Ensure that 'Live' is selected.
 
