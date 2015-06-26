@@ -10,7 +10,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(3)** Navigate to the PayPal Developer Dashboard.
 
-**(4)** Click 'My apps' under the heading Dashboard on the left side of the page.
+**(4)** Click 'My apps' under the heading 'Dashboard' on the left side of the page.
 
 **(5)** Click the 'Create App' button.
 
