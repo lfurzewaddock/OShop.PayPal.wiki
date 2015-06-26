@@ -38,6 +38,8 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 ![Orchard dashboard OShop.PayPal enter settings](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-settings-complete.gif)
 
+**(15)** Click the 'Validate credentials button.
+
 ![Orchard dashboard OShop.PayPal validate credentials](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-settings-validate-credentials.gif)
 
 ### Check supported 3 letter currency code
