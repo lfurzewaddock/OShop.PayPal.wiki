@@ -17,7 +17,9 @@ Enter an 'App name' and select a 'Sandbox developer account' / email address
 
 Click 'Create App' button.
 
-You will need to copy the Client ID and secret strings under the heading 'Credential Pairs' into the relevant fields within OShop > Settings > PayPal (tab).
+You will need to copy the Client ID and secret strings under the heading 'Credential Pairs' into the relevant fields.
+
+**OShop > Settings > PayPal**
 
 ### Supported 3 letter currency code required
 
