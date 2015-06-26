@@ -37,3 +37,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 **(13)** Click the 'Validate credentials' button.  If everything is OK, you will see the "Valid credentials." confirmation message.
 
 ![Orchard dashboard OShop.PayPal validate credentials](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-live-settings-validate-credentials.gif)
+
+**(14)** You have successfully reconfigured the OShop.PayPal module. It is ready to go live! 
+
+### Good luck!
