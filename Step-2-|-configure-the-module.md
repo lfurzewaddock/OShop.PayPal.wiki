@@ -1,22 +1,24 @@
-### WIP
+### Create a PayPal app
+
+The OShop.PayPal module implements the PayPal REST API for accepting a PayPal payment. PayPal provides a Sandbox environment for testing before 'going live'.
+
+To use this API in the Sandbox or live environments, you need to get your application credentials, including an OAuth token, used in each API call.
+
+**(1)** Visit the PayPal Developer site [https://developer.paypal.com](https://developer.paypal.com) to create an app.
+
+**(2)** Login with your existing standard PayPal account or sign up for a new account.
+
+**(3)** Navigate to the PayPal Developer Dashboard.
+
+**(4)** Click 'My apps' under the heading Dashboard on the left side of the page.
+
+**(5)** Click the 'Create App' button.
+
+**(6)** Enter a descriptive 'App name' to help distinguish it from other apps and select a 'Sandbox developer account' / email address.
+
+**(7)** Click the 'Create App' button.
 
 
-
-[https://developer.paypal.com](https://developer.paypal.com)
-
-[https://developer.paypal.com/webapps/developer/docs/integration/direct/make-your-first-call/](https://developer.paypal.com/webapps/developer/docs/integration/direct/make-your-first-call/)
-
-Login
-
-Dashboard
-
-My apps
-
-Click 'Create App' button.
-
-Enter an 'App name' and select a 'Sandbox developer account' / email address
-
-Click 'Create App' button.
 
 You will need to copy the Client ID and secret strings under the heading 'Credential Pairs' into the relevant fields.
 
