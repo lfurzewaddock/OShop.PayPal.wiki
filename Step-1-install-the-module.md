@@ -22,7 +22,7 @@ Navigate to the home page of the GitHub project fork, or the parent GitHub proje
 
 ### Enable the OShop.PayPal feature
 
-**(5)** Navigate to the features tab within the Modules section of the Orchard dashboard
+**(5)** Navigate to the features tab within the Modules section of the Orchard dashboard.
 
 **Orchard Admin Dashboard > Modules > Features**
 
