@@ -22,11 +22,13 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(9)** Notice the 'Sandbox' / 'Live toggle switch towards the top right corner of the the page. Ensure that 'Sandbox' is selected.
 
-**(10)** Towards the bottom of the page under the heading 'SANDBOX APP SETTINGS' ensure that only the 'Accept payments' option is selected. Remember to click the 'Advanced options' link after 'Accept payments' and check that both' Future Payments' and 'Billing agreements' option are not selected. 
+**(10)** Towards the bottom of the page under the heading 'SANDBOX APP SETTINGS' ensure that only the 'Accept payments' option is selected. Remember to click the 'Advanced options' link after 'Accept payments' and check that both 'Future Payments' and 'Billing agreements' option are not selected. 
 
 **(11)** Click the 'Save' button and acknowledge the warning regarding removing features from your app.
 
-**(12)** You will need to copy the Client ID and secret strings under the heading 'Credential Pairs' into the relevant fields.
+**(12)** You will need the 'Client ID' and 'Secret' strings under the heading 'Credential Pairs' to configure your OShop.PayPal module.
+
+## 
 
 **OShop > Settings > PayPal**
 
