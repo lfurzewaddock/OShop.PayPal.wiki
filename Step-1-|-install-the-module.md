@@ -6,6 +6,8 @@ Navigate to the  home page of the github project fork, such as this one or the p
 
 **(1)** Click the 'Download ZIP' button and save it to a location on your computer where you can easily find it.
 
+![Screenshot of 'Download ZIP' button.](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Github-OShop-PayPal-project-home-download-ZIP-button.gif)
+
 https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Github-OShop-PayPal-project-home-download-ZIP-button.gif
 
 **(2)** Extract the contents of the ZIP file. 
