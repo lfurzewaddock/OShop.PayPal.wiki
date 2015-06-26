@@ -1,4 +1,4 @@
-At the time of writing this wiki, there is no officially released version of the OShop.PayPal module. If when reading this wiki there is an official release available, you may choose to download and install that instead.
+At the time of writing this wiki, there is no official release of the OShop.PayPal module. If when reading this wiki there is an official release available, you may choose to download and install that instead.
 
 The instructions below cover installing the latest available development version.
 
@@ -34,4 +34,4 @@ Navigate to the home page of the GitHub project fork, or the parent GitHub proje
 
 **(8)** You have successfully installed the OShop PayPal module for OShop in your Orchard CMS instance. It is ready to be configured.
 
-Visit the Orchard documentation: [Enabling and disabling features](http://docs.orchardproject.net/Documentation/Enabling-and-disabling-features) for more infomration.
+Visit the Orchard documentation: [Enabling and disabling features](http://docs.orchardproject.net/Documentation/Enabling-and-disabling-features) for more information.
