@@ -50,7 +50,7 @@ Ensure you have entered a supported 3 letter currency code in the 'Iso Code' fie
 
 Visit the PayPal developer documentation: [Country & Currency Support for PayPal REST API Payments](https://developer.paypal.com/docs/integration/direct/rest_api_payment_country_currency_support/) for more information.
 
-### REST API implementation type: Accept a PayPal payment
+### REST API implementation: Accept a PayPal payment
 
 Visit the PayPal developer documentation: [Accept a PayPal payment](https://developer.paypal.com/docs/integration/web/accept-paypal-payment/#get-payment-approval) for more information.
 
