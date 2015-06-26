@@ -32,7 +32,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(13)** Navigate to the OShop.PayPal settings
 
-**OShop > Settings > PayPal**
+**Orchard Admin Dashboard > OShop > Settings > PayPal**
 
 **(14)** Enter your Client ID and Secret strings with the 'SANDBOX API CREDENTIALS' created earlier and make sure the 'Use sandbox' check box is selected, before clicking the 'Save' button.
 
@@ -46,7 +46,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(16)** Navigate to the OShop general settings
 
-**OShop > Settings > General**
+**Orchard Admin Dashboard > OShop > Settings > General**
 
 Ensure you have entered a supported 3 letter currency code into the 'Iso Code' field, e.g. EUR or GBP
 
