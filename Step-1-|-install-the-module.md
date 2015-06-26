@@ -2,7 +2,7 @@ At the time of writing this wiki, there is no officially released version of the
 
 ### Download the module ZIP file
 
-Navigate to the  home page of the github project fork, such as this one or the parent github project [OShop/OShop.PayPal](https://github.com/OShop/OShop.PayPal). Under normal circumstances, you would choose to install the module downloaded from the parent github project [OShop/OShop.PayPal](https://github.com/OShop/OShop.PayPal), unless there was a specific feature you want which is only available in a forked project.
+Navigate to the  home page of the github project fork, such as this one or the parent GitHub project [OShop/OShop.PayPal](https://github.com/OShop/OShop.PayPal). Under normal circumstances, you would choose to install the module downloaded from the parent GitHub project [OShop/OShop.PayPal](https://github.com/OShop/OShop.PayPal), unless there is a feature which is only available in a forked project.
 
 **(1)** Click the 'Download ZIP' button and save it to a location on your computer where you can easily find it.
 
