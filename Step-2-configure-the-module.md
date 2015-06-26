@@ -28,11 +28,21 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(12)** You will need the 'Client ID' and 'Secret' strings under the heading 'Credential Pairs' to configure your OShop.PayPal module.
 
-## 
+### Enter your PayPal app details
+
+**(13)** Navigate to the OShop.PayPal settings
 
 **OShop > Settings > PayPal**
 
-### Check supported 3 letter currency code
+**(14)** Enter your Client ID and Secret strings created earlier and check the 'Use sandbox' check box, before clicking the 'Save' button.
+
+![Orchard dashboard OShop.PayPal enter settings](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-settings-complete.gif)
+
+**(15)** Click the 'Validate credentials' button.  If everything is OK, you will see the "Valid credentials." confirmation message.
+
+![Orchard dashboard OShop.PayPal validate credentials](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-OShop-PayPal-settings-validate-credentials.gif)
+
+### Use a 3 letter currency code
 
 Ensure you have entered a supported 3 letter currency code in the 'Iso Code' field, e.g. EUR or GBP
 
@@ -47,7 +57,3 @@ Visit the PayPal developer documentation: [Accept a PayPal payment](https://deve
 and
 
 Visit the PayPal developer documentation: [Explore further payment capabilities](https://developer.paypal.com/docs/integration/direct/explore-payment-capabilities) for more information.
-
-### Test in the sandbox before going live
-
-Visit the PayPal developer documentation: [Test REST API transactions](https://developer.paypal.com/docs/integration/direct/test-the-api/) for more information.
