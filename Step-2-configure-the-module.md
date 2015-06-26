@@ -51,3 +51,5 @@ To use this API in both the Sandbox and live environments, you need to get your 
 Ensure you have entered a supported 3 letter currency code into the 'Iso Code' field, e.g. EUR or GBP
 
 Visit the PayPal developer documentation: [Country & Currency Support for PayPal REST API Payments](https://developer.paypal.com/docs/integration/direct/rest_api_payment_country_currency_support/) for more information.
+
+**(17)** You have successfully configured the OShop.PayPal module. It is ready to be tested.
