@@ -1,7 +1,3 @@
-### Install the module
-
-*Assumptions: You have a working instance of Orchard (version 1.9.0 or above) and have already installed and configured the OShop module which this module: OShop.PayPal depends on.*
-
 At the time of writing this wiki, there is no officially released version of the OShop.PayPal module. If when reading this wiki there is an official version released, you may choose to download and install that instead. The instructions below cover installing the latest development version available.
 
 ### Download the module ZIP file
