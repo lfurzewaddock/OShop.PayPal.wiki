@@ -28,7 +28,7 @@ Navigate to the home page of the GitHub project fork, or the parent GitHub proje
 
 ![Orchard dashboard modules enable OShop.PayPal feature](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature.gif)
 
-**(7)** If everything is OK, you will see the "OShop PayPal was enabled" confirmation message. The OShop PayPal feature depends on the OShop Payment feature, so you will also see "OShop Payment was enabled", if it was enabled already.
+**(7)** If everything is OK, you will see the "OShop PayPal was enabled" confirmation message. The OShop PayPal feature depends on the OShop Payment feature, so you will also see "OShop Payment was enabled", if it was not enabled already.
 
 ![Orchard dashboard modules enable OShop.PayPal feature complete](https://raw.githubusercontent.com/wiki/lfurzewaddock/OShop.PayPal/image/Orchard-dashboard-modules-enable-OShop-PayPal-feature-complete.gif)
 
