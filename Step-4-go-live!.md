@@ -16,7 +16,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(6)** After a short while you will be presented with the details of your app.
 
-**(7)** Notice the 'Sandbox' / 'Live toggle switch towards the top right corner of the the page. Ensure that 'Live' is selected.
+**(7)** Notice the 'Sandbox' / 'Live' toggle switch towards the top right corner of the the page. Ensure that 'Live' is selected.
 
 **(8)** Towards the bottom of the page under the heading 'SANDBOX APP SETTINGS' ensure that only the 'Accept payments' option is selected. Remember to click the 'Advanced options' link after 'Accept payments' and check that both 'Future Payments' and 'Billing agreements' options are not selected. 
 
