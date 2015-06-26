@@ -6,7 +6,7 @@ To use this API in both the Sandbox and live environments, you need to get your 
 
 **(1)** Visit the PayPal Developer site [https://developer.paypal.com](https://developer.paypal.com) to create an app.
 
-**(2)** Login with your existing standard PayPal account or sign up for a new account.
+**(2)** Log in with your existing standard PayPal account or sign up for a new account.
 
 **(3)** Navigate to the PayPal Developer Dashboard.
 
